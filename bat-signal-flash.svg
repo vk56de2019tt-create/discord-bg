@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 500"
+     role="img"
+     aria-labelledby="title description">
+  <title id="title">Bat-Signal Flash</title>
+  <desc id="description">A glowing, symmetrical bat silhouette on a transparent background. The theme controls when and how briefly it appears.</desc>
+  <defs>
+    <filter id="signal-glow" x="-35%" y="-55%" width="170%" height="210%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="13" result="softGlow"/>
+      <feColorMatrix in="softGlow" type="matrix"
+        values="1 0 0 0 0.95
+                0 1 0 0 0.78
+                0 0 1 0 0.32
+                0 0 0 1 0" result="warmGlow"/>
+      <feMerge>
+        <feMergeNode in="warmGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path
+    d="M600 92
+       C581 68 560 52 536 43
+       L522 115
+       C489 87 458 69 423 62
+       L435 146
+       C386 124 330 116 278 133
+       C324 155 365 181 384 223
+       C337 234 299 263 270 308
+       C328 289 380 289 424 320
+       C474 356 530 399 600 422
+       C670 399 726 356 776 320
+       C820 289 872 289 930 308
+       C901 263 863 234 816 223
+       C835 181 876 155 922 133
+       C870 116 814 124 765 146
+       L777 62
+       C742 69 711 87 678 115
+       L664 43
+       C640 52 619 68 600 92 Z"
+    fill="#fff1b5"
+    filter="url(#signal-glow)"/>
+</svg>
